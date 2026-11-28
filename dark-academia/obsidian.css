@@ -1,0 +1,82 @@
+/* Dark Academia for Obsidian */
+.theme-dark, .theme-light {
+  color-scheme: dark;
+  --background-primary: #221a15;
+  --background-primary-alt: #33271f;
+  --background-secondary: #1b1410;
+  --background-secondary-alt: #15100d;
+  --background-modifier-border: #68503d;
+  --background-modifier-border-hover: #a98b6b;
+  --background-modifier-border-focus: #e2bb80;
+  --background-modifier-form-field: #33271f;
+  --background-modifier-form-field-hover: #3f3026;
+  --background-modifier-hover: #33271f;
+  --background-modifier-active-hover: #51392b;
+
+  --text-normal: #eee0cc;
+  --text-muted: #c4ad93;
+  --text-faint: #b19d86;
+  --text-selection: #51392b;
+  --text-highlight-bg: #5b422a;
+  --text-on-accent: #221a15;
+  --text-on-accent-inverted: #221a15;
+  --text-accent: #e2bb80;
+  --text-accent-hover: #ffdda2;
+  --text-error: #eda09a;
+  --text-success: #bbca97;
+  --text-warning: #ecc786;
+
+  --color-accent: #e2bb80;
+  --color-accent-1: #ecc786;
+  --color-accent-2: #ffdda2;
+  --color-accent-hsl: 36, 63%, 69%;
+  --interactive-normal: #33271f;
+  --interactive-hover: #3f3026;
+  --interactive-accent: #e2bb80;
+  --interactive-accent-hover: #ecc786;
+  --interactive-accent-hsl: var(--color-accent-hsl);
+
+  --h1-color: #ffdda2;
+  --h2-color: #ecc786;
+  --h3-color: #eab18a;
+  --h4-color: #bbca97;
+  --h5-color: #d9b16a;
+  --h6-color: #d9b0ce;
+  --link-color: #d9b16a;
+  --link-color-hover: #e4bd72;
+  --link-external-color: #a6cfc5;
+  --link-external-color-hover: #bde4d9;
+  --link-unresolved-color: #d9b0ce;
+  --link-unresolved-opacity: 1;
+  --link-unresolved-decoration-color: #d9b0ce;
+
+  --code-background: #1b1410;
+  --code-normal: #a6cfc5;
+  --code-comment: #c4ad93;
+  --code-function: #d9b16a;
+  --code-keyword: #d9b0ce;
+  --code-important: #eda09a;
+  --code-operator: #e3cfb5;
+  --code-property: #a6cfc5;
+  --code-punctuation: #e3cfb5;
+  --code-string: #bbca97;
+  --code-tag: #eda09a;
+  --code-value: #eab18a;
+
+  --nav-item-color: #c4ad93;
+  --nav-item-color-hover: #eee0cc;
+  --nav-item-color-active: #fff4e4;
+  --nav-item-color-selected: #fff4e4;
+  --nav-item-background-active: #51392b;
+  --nav-item-background-selected: #51392b;
+  --tag-color: #a6cfc5;
+  --tag-color-hover: #bde4d9;
+  --tag-background: #33271f;
+  --tag-background-hover: #3f3026;
+  --blockquote-border-color: #e2bb80;
+  --graph-line: #68503d;
+  --graph-node: #e2bb80;
+  --graph-node-focused: #d9b16a;
+  --graph-node-tag: #a6cfc5;
+  --graph-node-attachment: #bbca97;
+}

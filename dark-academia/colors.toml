@@ -1,0 +1,34 @@
+mode = "dark"
+
+# Parchment text, worn brass accents, and brown-black surfaces.
+accent = "#e2bb80"
+selection = "#51392b"
+selection_foreground = "#fff4e4"
+muted = "#c4ad93"
+
+background = "#221a15"
+dark_background = "#1b1410"
+darker_background = "#15100d"
+lighter_background = "#33271f"
+
+foreground = "#eee0cc"
+dark_foreground = "#b19d86"
+light_foreground = "#e3cfb5"
+bright_foreground = "#fff4e4"
+
+red = "#eda09a"
+yellow = "#ecc786"
+orange = "#eab18a"
+green = "#bbca97"
+cyan = "#a6cfc5"
+# Brass shades for applications that use the ANSI blue slots.
+blue = "#d9b16a"
+magenta = "#d9b0ce"
+brown = "#c69e7c"
+
+bright_red = "#ffb5ae"
+bright_yellow = "#ffdda2"
+bright_green = "#cfdeab"
+bright_cyan = "#bde4d9"
+bright_blue = "#e4bd72"
+bright_magenta = "#efc6df"
